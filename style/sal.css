@@ -1,0 +1,60 @@
+
+.sal {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.itemDivSal {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    justify-content: space-between;
+}
+
+.itemDivSal img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.text {
+    font-weight: bold;
+    font-size: 1.1em;
+    flex: 2;
+    margin: 0 15px;
+}
+
+.price, .amount {
+    color: #555;
+    flex: 1;
+    text-align: center;
+}
+
+.buttonToRemove {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:not(.buttonToRemove) {
+    display: block;
+    margin: 20px auto;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
