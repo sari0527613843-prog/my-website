@@ -17,7 +17,7 @@ const Header = [
     { text: "גלרית פרויקטים", link: "./galary.html", for: ["user"] },
     { text: "קטלוג", link: "./cards.html", for: ["user"] },
     { text: "הרשאות מנהל", link: "./admin.html", for: ["manager"] },
-    { text: "סל קניות", link: "./sal.html.", for: ["manager"] },
+    { text: "סל קניות", link: "./sal.html", for: ["manager"] },
     { text: "עיצוב", link: "./design.html", for: ["user"] },
     { text: "כניסת משתמש אחר", link: "./login.html", for: ["manager", "user"] }
 
